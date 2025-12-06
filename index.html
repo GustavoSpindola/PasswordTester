@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="group">
+    <h1>Password Strenght test</h1>
+    
+    <label for="passwordInput">Password: </label>
+    <input type="text" id="password" placeholder="Type your Password">
+
+    <label for="power-point">Strenght of Password</label>
+
+    <div class="power-container" aria-hidden="true">
+        <div id="power-point" role="progressbar" aria-valuemin="o" aria-valuemax="4" aria-valuenow="0"></div>
+    </div>
+
+    <div class="Strenght-text" id="strenghtLabel">Too-short</div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
